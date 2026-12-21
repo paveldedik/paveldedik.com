@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-07T15:19:36Z",
+  "checkedAt": "2026-12-21T11:48:20Z",
   "updatedAt": "2026-12-07T15:19:36Z",
   "source": "https://www.tanecniskolaeso.cz/tanecni-kurzy",
   "venue": {
@@ -849,7 +849,7 @@
         "2027-04-05"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-21"
     },
     {
       "code": "27B480",
@@ -876,7 +876,7 @@
         "2027-04-05"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-21"
     },
     {
       "code": "27B481",
@@ -899,7 +899,7 @@
         "2027-03-30"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-21"
     },
     {
       "code": "27B482",
@@ -926,7 +926,7 @@
         "2027-03-30"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-21"
     },
     {
       "code": "27B483",
@@ -953,7 +953,7 @@
         "2027-04-07"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-21"
     },
     {
       "code": "27B484",
@@ -980,7 +980,7 @@
         "2027-04-01"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-21"
     },
     {
       "code": "27B485",
@@ -1007,7 +1007,7 @@
         "2027-04-01"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-21"
     },
     {
       "code": "27B486",
@@ -1034,7 +1034,7 @@
         "2027-04-09"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-21"
     },
     {
       "code": "27B487",
@@ -1062,7 +1062,7 @@
         "2027-04-04"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-21"
     },
     {
       "code": "27B488",
@@ -1090,7 +1090,7 @@
         "2027-04-04"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-21"
     },
     {
       "code": "27C136",
@@ -1117,7 +1117,7 @@
         "2027-04-05"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-21"
     },
     {
       "code": "27C137",
@@ -1144,7 +1144,7 @@
         "2027-04-07"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-21"
     },
     {
       "code": "27D362",
@@ -1171,7 +1171,7 @@
         "2027-04-05"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-21"
     },
     {
       "code": "27D363",
@@ -1198,7 +1198,7 @@
         "2027-03-30"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-21"
     },
     {
       "code": "27D364",
@@ -1225,7 +1225,7 @@
         "2027-04-01"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-21"
     },
     {
       "code": "27D365",
@@ -1253,7 +1253,7 @@
         "2027-04-04"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-21"
     },
     {
       "code": "27HB31",
@@ -1281,7 +1281,7 @@
         "2027-04-04"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-21"
     },
     {
       "code": "27M55",
@@ -1308,7 +1308,7 @@
         "2027-03-30"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-21"
     },
     {
       "code": "27P71",
@@ -1335,7 +1335,7 @@
         "2027-03-30"
       ],
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-21"
     }
   ],
   "recurring": [
@@ -1375,22 +1375,22 @@
     {
       "source": "https://www.tanecniskolaeso.cz/tanecni-kurzy/bambusove-tanecni",
       "text": "Lekce neprobíhají v těchto dnech: 20. až 27. 2. 2027 (jarní prázdniny), 26. až 29. 3. 2027 (Velikonoce). O Vánocích (23. 12. 2026 až 2. 1. 2027 včetně) se netančí!",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-21"
     },
     {
       "source": "https://www.tanecniskolaeso.cz/akce/tancirna-eso-original",
       "text": "pátek 20.00 - 22.00 ... pravidelně celý rok kromě Vánoc - tedy i o prázdninách (letních i jarních), i o státních svátcích, atd.",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-21"
     },
     {
       "source": "https://www.tanecniskolaeso.cz/akce/tancirna-eso-original",
       "text": "přes Vánoce neprobíhají žádné tančírny (23. 12. 2026 až 2. 1. 2027 včetně)",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-21"
     },
     {
       "source": "https://www.tanecniskolaeso.cz/akce/tancirna-eso-original",
       "text": "18. 12. 2026 a 8. 1. 2027 tančírna normálně běží!",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-21"
     }
   ]
 }
