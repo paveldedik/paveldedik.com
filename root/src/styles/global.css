@@ -77,19 +77,20 @@ body {
 }
 
 h1 {
-  font-size: 32px;
+  font-size: 56px;
   font-weight: 800;
-  line-height: 1.3;
+  line-height: 1.1;
+  letter-spacing: -0.04em;
 }
 
 /* Terminal cursor after the page title */
 h1::after {
   content: "";
   display: inline-block;
-  width: 16px;
-  height: 28px;
-  margin-left: 10px;
-  vertical-align: -3px;
+  width: 26px;
+  height: 46px;
+  margin-left: 14px;
+  vertical-align: -5px;
   background-color: var(--accent);
   animation: blink 1.1s linear infinite;
 }
@@ -171,7 +172,7 @@ a:hover {
   box-sizing: content-box;
   max-width: var(--max-width);
   margin: 0 auto;
-  padding: 10px 20px var(--spacing-xl);
+  padding: 24px 20px var(--spacing-xl);
 }
 
 /* Background: dot grid at the edges and a circuit with travelling pulses */
@@ -308,7 +309,7 @@ nav a.active {
   display: flex;
   align-items: center;
   gap: 10px;
-  margin-top: 10px;
+  margin-top: 14px;
   font-size: 14px;
   color: var(--color-text-secondary);
 }
@@ -381,6 +382,15 @@ main ul:not([class]) li:nth-child(4n + 3) {
 
 main ul:not([class]) li:nth-child(4n + 4) {
   --accent: var(--color-deep-peach);
+}
+
+/* Quieter second half of a list item */
+.detail {
+  color: var(--color-text-secondary);
+}
+
+.detail strong {
+  color: var(--color-text);
 }
 
 /* Work Experience & Projects */
@@ -488,12 +498,14 @@ main ul:not([class]) li:nth-child(4n + 4) {
 /* Responsive Design */
 @media (max-width: 768px) {
   h1 {
-    font-size: 28px;
+    font-size: 42px;
   }
 
   h1::after {
-    width: 14px;
-    height: 24px;
+    width: 20px;
+    height: 35px;
+    margin-left: 10px;
+    vertical-align: -4px;
   }
 
   .experience-item,
